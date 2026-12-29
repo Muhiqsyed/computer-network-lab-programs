@@ -22,13 +22,31 @@ Nine numbered experiments from the supplied college lab study material. These ar
 - Experiments 4–9: Java JDK. Run commands from the corresponding experiment folder.
 - The socket examples bind to loopback only. Use disposable sample files, not personal data. RSA is a textbook demonstration, not production cryptography.
 
+## How to open, type, save and run the programs
+
+1. Open a Linux lab terminal (Ctrl+Alt+T on Ubuntu).
+2. Type the file creation command shown before each code block and press Enter.
+3. Copy only the program code (not the terminal commands) from GitHub into the editor.
+4. In Nano, press **Ctrl+O** (letter O, not zero) to write out; press **Enter** to confirm the filename; then press **Ctrl+X** to exit.
+5. Run the commands listed after each program. If you use Gedit, press Ctrl+S to save and close the editor before running.
+
+Use the same terminal folder for each program's files. For client/server programs, open two terminals in that folder.
+
 ## Copyable programs
 
 ### Program 1: Point-to-point network and packet drops
 
-**Run:** `ns lab1.tcl` then `awk -f program1.awk lab1.tr`
-
 **[lab1.tcl](01-point-to-point/lab1.tcl)**
+
+**Step 1: Open the file.**
+
+As in the lab handout: `gedit lab1.tcl`. Or use Nano:
+
+```bash
+nano lab1.tcl
+```
+
+**Step 2: Copy and paste this code.**
 
 ```tcl
 set ns [new Simulator]
@@ -66,7 +84,25 @@ $ns at 5.0 "finish"
 $ns run
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+
+
 **[program1.awk](01-point-to-point/program1.awk)**
+
+**Step 1: Open the file.**
+
+As in the lab handout: `gedit program1.awk`. Or use Nano:
+
+```bash
+nano program1.awk
+```
+
+**Step 2: Copy and paste this code.**
 
 ```awk
 BEGIN {
@@ -90,12 +126,33 @@ printf("The no. of packets received: %d\n",rcount);
 }
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+```bash
+ns lab1.tcl
+awk -f program1.awk lab1.tr
+```
+
 
 ### Program 2: Ping messages and congestion
 
-**Run:** `ns prg2.tcl`
-
 **[prg2.tcl](02-ping-congestion/prg2.tcl)**
+
+**Step 1: Open the file.**
+
+As in the lab handout: `gedit prg2.tcl`. Or use Nano:
+
+```bash
+nano prg2.tcl
+```
+
+**Step 2: Copy and paste this code.**
 
 ```tcl
 #Create Simulator
@@ -208,12 +265,32 @@ $ns at 1.8 "Finish"
 $ns run
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+```bash
+ns prg2.tcl
+```
+
 
 ### Program 3: Ethernet LAN and congestion window
 
-**Run:** `ns prog3.tcl` (NAM and xgraph for visualization)
-
 **[prog3.tcl](03-ethernet-lan/prog3.tcl)**
+
+**Step 1: Open the file.**
+
+As in the lab handout: `gedit prog3.tcl`. Or use Nano:
+
+```bash
+nano prog3.tcl
+```
+
+**Step 2: Copy and paste this code.**
 
 ```tcl
 # Create Simulator
@@ -336,12 +413,31 @@ $ns at 25.2 "Finish"
 $ns run
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+```bash
+ns prog3.tcl
+```
+NAM and xgraph display the simulation and congestion window when installed.
+
 
 ### Program 4: CRC-CCITT (16-bit)
 
-**Run:** `javac CRC4.java` then `java CRC4`. CRC-CCITT polynomial bits: `10001000000100001`.
-
 **[CRC4.java](04-crc/CRC4.java)**
+
+**Step 1: Open the file.**
+
+```bash
+nano CRC4.java
+```
+
+**Step 2: Copy and paste this code.**
 
 ```java
 import java.util.Scanner;
@@ -417,12 +513,32 @@ else
 }
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+```bash
+javac CRC4.java
+java CRC4
+```
+For the CRC-CCITT polynomial, enter `10001000000100001` as the generator.
+
 
 ### Program 5: Bellman–Ford shortest path
 
-**Run:** `javac ford.java` then `java ford`. Enter the vertex count, adjacency matrix, and source vertex.
-
 **[ford.java](05-bellman-ford/ford.java)**
+
+**Step 1: Open the file.**
+
+```bash
+nano ford.java
+```
+
+**Step 2: Copy and paste this code.**
 
 ```java
 import java.util.Scanner;
@@ -516,12 +632,32 @@ System.out.println("distance of source"+source+"to"+vertex+"is" + D[vertex]);
 }
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+```bash
+javac ford.java
+java ford
+```
+Enter the vertex count, adjacency matrix and source vertex.
+
 
 ### Program 6: TCP client/server file transfer
 
-**Run:** `javac TCPS.java TCPC.java`. Start `java TCPS` in one terminal and `java TCPC` in another, then request `sample.txt`. Run both in this folder.
-
 **[TCPS.java](06-tcp-file-transfer/TCPS.java)**
+
+**Step 1: Open the file.**
+
+```bash
+nano TCPS.java
+```
+
+**Step 2: Copy and paste this code.**
 
 ```java
 import java.net.*;
@@ -566,7 +702,23 @@ ContentRead.close();
 }
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+
+
 **[TCPC.java](06-tcp-file-transfer/TCPC.java)**
+
+**Step 1: Open the file.**
+
+```bash
+nano TCPC.java
+```
+
+**Step 2: Copy and paste this code.**
 
 ```java
 import java.net.*;
@@ -607,12 +759,43 @@ System.out.println(str);
 }
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+Create a sample file first: `nano sample.txt`, type `Computer Networks Lab`, then save with Ctrl+O, Enter, Ctrl+X.
+
+Compile both files:
+```bash
+javac TCPS.java
+javac TCPC.java
+```
+Terminal 1:
+```bash
+java TCPS
+```
+Terminal 2 (same folder):
+```bash
+java TCPC
+```
+When asked for the filename, enter `sample.txt`.
+
 
 ### Program 7: UDP client/server (uppercase echo)
 
-**Run:** `javac UDPServer.java UDPClient.java`. Start `java UDPServer` and `java UDPClient` in separate terminals. Enter text in the client. Stop the server with Ctrl+C.
-
 **[UDPServer.java](07-udp-client-server/UDPServer.java)**
+
+**Step 1: Open the file.**
+
+```bash
+nano UDPServer.java
+```
+
+**Step 2: Copy and paste this code.**
 
 ```java
 import java.net.*;
@@ -648,7 +831,23 @@ import java.net.*;
       }
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+
+
 **[UDPClient.java](07-udp-client-server/UDPClient.java)**
+
+**Step 1: Open the file.**
+
+```bash
+nano UDPClient.java
+```
+
+**Step 2: Copy and paste this code.**
 
 ```java
 import java.io.*;
@@ -687,12 +886,41 @@ import java.io.*;
        }
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+Compile both files:
+```bash
+javac UDPServer.java
+javac UDPClient.java
+```
+Terminal 1:
+```bash
+java UDPServer
+```
+Terminal 2 (same folder):
+```bash
+java UDPClient
+```
+Enter text in the client; press Ctrl+C in the server terminal when finished.
+
 
 ### Program 8: RSA encryption and decryption
 
-**Run:** `javac RSA.java` then `java RSA`. Use short ASCII text for this textbook example.
-
 **[RSA.java](08-rsa/RSA.java)**
+
+**Step 1: Open the file.**
+
+```bash
+nano RSA.java
+```
+
+**Step 2: Copy and paste this code.**
 
 ```java
 import java.io.BufferedReader;
@@ -766,12 +994,32 @@ import java.io.BufferedReader;
 }
 ```
 
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+```bash
+javac RSA.java
+java RSA
+```
+Enter short ASCII plain text when prompted.
+
 
 ### Program 9: Leaky bucket congestion control
 
-**Run:** `javac lab7.java` then `java lab7`. Enter a packet count and sizes.
-
 **[lab7.java](09-leaky-bucket/lab7.java)**
+
+**Step 1: Open the file.**
+
+```bash
+nano lab7.java
+```
+
+**Step 2: Copy and paste this code.**
 
 ```java
 import java.util.Scanner;
@@ -827,6 +1075,21 @@ import java.util.Scanner;
        }
 }
 ```
+
+**Step 3: Save and exit (Nano).**
+
+- Press **Ctrl+O** to write out.
+- Press **Enter** to confirm the filename.
+- Press **Ctrl+X** to exit Nano.
+
+**Run the program:**
+
+```bash
+javac lab7.java
+java lab7
+```
+Enter the number of packets and their sizes.
+
 
 ## Transcription notes
 
