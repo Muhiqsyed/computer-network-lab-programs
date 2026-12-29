@@ -4,17 +4,17 @@ Nine numbered experiments from the supplied college lab study material. These ar
 
 ## Program index
 
-| No. | Experiment | Source files |
-| --- | --- | --- |
-| 1 | Point-to-point network and packet drops | [lab1.tcl](01-point-to-point/lab1.tcl) · [program1.awk](01-point-to-point/program1.awk) |
-| 2 | Ping messages and congestion | [prg2.tcl](02-ping-congestion/prg2.tcl) |
-| 3 | Ethernet LAN and congestion window | [prog3.tcl](03-ethernet-lan/prog3.tcl) |
-| 4 | CRC-CCITT (16-bit) | [CRC4.java](04-crc/CRC4.java) |
-| 5 | Bellman–Ford shortest path | [ford.java](05-bellman-ford/ford.java) |
-| 6 | TCP client/server file transfer | [TCPS.java](06-tcp-file-transfer/TCPS.java) · [TCPC.java](06-tcp-file-transfer/TCPC.java) · [sample.txt](06-tcp-file-transfer/sample.txt) |
-| 7 | UDP client/server (uppercase echo) | [UDPServer.java](07-udp-client-server/UDPServer.java) · [UDPClient.java](07-udp-client-server/UDPClient.java) |
-| 8 | RSA encryption and decryption | [RSA.java](08-rsa/RSA.java) |
-| 9 | Leaky bucket congestion control | [lab7.java](09-leaky-bucket/lab7.java) |
+| No. | Experiment | Starting command(s) | Source files |
+| --- | --- | --- | --- |
+| 1 | Point-to-point network and packet drops | `gedit lab1.tcl` / `gedit program1.awk` | [lab1.tcl](01-point-to-point/lab1.tcl) · [program1.awk](01-point-to-point/program1.awk) |
+| 2 | Ping messages and congestion | `gedit prg2.tcl` | [prg2.tcl](02-ping-congestion/prg2.tcl) |
+| 3 | Ethernet LAN and congestion window | `gedit prog3.tcl` | [prog3.tcl](03-ethernet-lan/prog3.tcl) |
+| 4 | CRC-CCITT (16-bit) | `nano CRC4.java` | [CRC4.java](04-crc/CRC4.java) |
+| 5 | Bellman–Ford shortest path | `nano ford.java` | [ford.java](05-bellman-ford/ford.java) |
+| 6 | TCP client/server file transfer | `nano TCPS.java` / `nano TCPC.java` | [TCPS.java](06-tcp-file-transfer/TCPS.java) · [TCPC.java](06-tcp-file-transfer/TCPC.java) · [sample.txt](06-tcp-file-transfer/sample.txt) |
+| 7 | UDP client/server (uppercase echo) | `nano UDPServer.java` / `nano UDPClient.java` | [UDPServer.java](07-udp-client-server/UDPServer.java) · [UDPClient.java](07-udp-client-server/UDPClient.java) |
+| 8 | RSA encryption and decryption | `nano RSA.java` | [RSA.java](08-rsa/RSA.java) |
+| 9 | Leaky bucket congestion control | `nano lab7.java` | [lab7.java](09-leaky-bucket/lab7.java) |
 
 ## Requirements
 
@@ -38,13 +38,13 @@ Use the same terminal folder for each program's files. For client/server program
 
 **[lab1.tcl](01-point-to-point/lab1.tcl)**
 
-**Step 1: Open the file.**
-
-As in the lab handout: `gedit lab1.tcl`. Or use Nano:
+**Commands (type this first in the terminal):**
 
 ```bash
-nano lab1.tcl
+gedit lab1.tcl
 ```
+
+If Gedit is unavailable, use `nano lab1.tcl` instead.
 
 **Step 2: Copy and paste this code.**
 
@@ -84,23 +84,25 @@ $ns at 5.0 "finish"
 $ns run
 ```
 
-**Step 3: Save and exit (Nano).**
+**Step 3: Save and exit.**
 
-- Press **Ctrl+O** to write out.
-- Press **Enter** to confirm the filename.
-- Press **Ctrl+X** to exit Nano.
+- In Gedit, press **Ctrl+S**, then close the editor.
+- If using Nano instead:
+  - Press **Ctrl+O** to write out.
+  - Press **Enter** to confirm the filename.
+  - Press **Ctrl+X** to exit Nano.
 
 
 
 **[program1.awk](01-point-to-point/program1.awk)**
 
-**Step 1: Open the file.**
-
-As in the lab handout: `gedit program1.awk`. Or use Nano:
+**Commands (type this first in the terminal):**
 
 ```bash
-nano program1.awk
+gedit program1.awk
 ```
+
+If Gedit is unavailable, use `nano program1.awk` instead.
 
 **Step 2: Copy and paste this code.**
 
@@ -126,11 +128,13 @@ printf("The no. of packets received: %d\n",rcount);
 }
 ```
 
-**Step 3: Save and exit (Nano).**
+**Step 3: Save and exit.**
 
-- Press **Ctrl+O** to write out.
-- Press **Enter** to confirm the filename.
-- Press **Ctrl+X** to exit Nano.
+- In Gedit, press **Ctrl+S**, then close the editor.
+- If using Nano instead:
+  - Press **Ctrl+O** to write out.
+  - Press **Enter** to confirm the filename.
+  - Press **Ctrl+X** to exit Nano.
 
 **Run the program:**
 
@@ -144,13 +148,13 @@ awk -f program1.awk lab1.tr
 
 **[prg2.tcl](02-ping-congestion/prg2.tcl)**
 
-**Step 1: Open the file.**
-
-As in the lab handout: `gedit prg2.tcl`. Or use Nano:
+**Commands (type this first in the terminal):**
 
 ```bash
-nano prg2.tcl
+gedit prg2.tcl
 ```
+
+If Gedit is unavailable, use `nano prg2.tcl` instead.
 
 **Step 2: Copy and paste this code.**
 
@@ -265,11 +269,13 @@ $ns at 1.8 "Finish"
 $ns run
 ```
 
-**Step 3: Save and exit (Nano).**
+**Step 3: Save and exit.**
 
-- Press **Ctrl+O** to write out.
-- Press **Enter** to confirm the filename.
-- Press **Ctrl+X** to exit Nano.
+- In Gedit, press **Ctrl+S**, then close the editor.
+- If using Nano instead:
+  - Press **Ctrl+O** to write out.
+  - Press **Enter** to confirm the filename.
+  - Press **Ctrl+X** to exit Nano.
 
 **Run the program:**
 
@@ -282,13 +288,13 @@ ns prg2.tcl
 
 **[prog3.tcl](03-ethernet-lan/prog3.tcl)**
 
-**Step 1: Open the file.**
-
-As in the lab handout: `gedit prog3.tcl`. Or use Nano:
+**Commands (type this first in the terminal):**
 
 ```bash
-nano prog3.tcl
+gedit prog3.tcl
 ```
+
+If Gedit is unavailable, use `nano prog3.tcl` instead.
 
 **Step 2: Copy and paste this code.**
 
@@ -413,11 +419,13 @@ $ns at 25.2 "Finish"
 $ns run
 ```
 
-**Step 3: Save and exit (Nano).**
+**Step 3: Save and exit.**
 
-- Press **Ctrl+O** to write out.
-- Press **Enter** to confirm the filename.
-- Press **Ctrl+X** to exit Nano.
+- In Gedit, press **Ctrl+S**, then close the editor.
+- If using Nano instead:
+  - Press **Ctrl+O** to write out.
+  - Press **Enter** to confirm the filename.
+  - Press **Ctrl+X** to exit Nano.
 
 **Run the program:**
 
@@ -431,7 +439,7 @@ NAM and xgraph display the simulation and congestion window when installed.
 
 **[CRC4.java](04-crc/CRC4.java)**
 
-**Step 1: Open the file.**
+**Commands (type this first in the terminal):**
 
 ```bash
 nano CRC4.java
@@ -532,7 +540,7 @@ For the CRC-CCITT polynomial, enter `10001000000100001` as the generator.
 
 **[ford.java](05-bellman-ford/ford.java)**
 
-**Step 1: Open the file.**
+**Commands (type this first in the terminal):**
 
 ```bash
 nano ford.java
@@ -651,7 +659,7 @@ Enter the vertex count, adjacency matrix and source vertex.
 
 **[TCPS.java](06-tcp-file-transfer/TCPS.java)**
 
-**Step 1: Open the file.**
+**Commands (type this first in the terminal):**
 
 ```bash
 nano TCPS.java
@@ -712,7 +720,7 @@ ContentRead.close();
 
 **[TCPC.java](06-tcp-file-transfer/TCPC.java)**
 
-**Step 1: Open the file.**
+**Commands (type this first in the terminal):**
 
 ```bash
 nano TCPC.java
@@ -789,7 +797,7 @@ When asked for the filename, enter `sample.txt`.
 
 **[UDPServer.java](07-udp-client-server/UDPServer.java)**
 
-**Step 1: Open the file.**
+**Commands (type this first in the terminal):**
 
 ```bash
 nano UDPServer.java
@@ -841,7 +849,7 @@ import java.net.*;
 
 **[UDPClient.java](07-udp-client-server/UDPClient.java)**
 
-**Step 1: Open the file.**
+**Commands (type this first in the terminal):**
 
 ```bash
 nano UDPClient.java
@@ -914,7 +922,7 @@ Enter text in the client; press Ctrl+C in the server terminal when finished.
 
 **[RSA.java](08-rsa/RSA.java)**
 
-**Step 1: Open the file.**
+**Commands (type this first in the terminal):**
 
 ```bash
 nano RSA.java
@@ -1013,7 +1021,7 @@ Enter short ASCII plain text when prompted.
 
 **[lab7.java](09-leaky-bucket/lab7.java)**
 
-**Step 1: Open the file.**
+**Commands (type this first in the terminal):**
 
 ```bash
 nano lab7.java
